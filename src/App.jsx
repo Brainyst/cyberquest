@@ -8,7 +8,7 @@ import Dashboard from './pages/Dashboard';
 import QuizCategory from './pages/QuizCategory';
 import ActiveQuiz from './pages/ActiveQuiz';
 import CyberInsights from './pages/CyberInsights';
-
+import Profile from './pages/Profile';
 import AdminDashboard from './pages/AdminDashboard';
 
 function App() {
@@ -27,6 +27,7 @@ function App() {
               <Route path="/quiz/:categoryId" element={<ActiveQuiz />} />
               <Route path="/insights" element={<CyberInsights />} />
               <Route path="/admin" element={<AdminDashboard />} />
+              <Route path="/profile" element={<Profile />} />
             </Route>
           </Routes>
         </div>

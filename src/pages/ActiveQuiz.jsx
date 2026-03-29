@@ -79,11 +79,38 @@ export default function ActiveQuiz() {
 
         if (currentUser) {
             try {
+                const today = new Date();
+                today.setHours(0, 0, 0, 0);
+                
+                let lastActive = userData?.lastActiveDate ? new Date(userData.lastActiveDate.toDate()) : null;
+                if (lastActive) lastActive.setHours(0, 0, 0, 0);
+                
+                let newStreak = userData?.currentStreak || 0;
+                let newLongest = userData?.longestStreak || 0;
+                
+                if (!lastActive) {
+                    newStreak = 1;
+                } else {
+                    const diffTime = Math.abs(today - lastActive);
+                    const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24)); 
+                    
+                    if (diffDays === 1) {
+                        newStreak += 1;
+                    } else if (diffDays > 1) {
+                        newStreak = 1;
+                    }
+                }
+                
+                newLongest = Math.max(newStreak, newLongest);
+
                 const userRef = doc(db, 'users', currentUser.uid);
                 await updateDoc(userRef, {
                     totalScore: increment(score),
                     quizzesAttempted: increment(1),
-                    highestScore: Math.max(score, userData?.highestScore || 0)
+                    highestScore: Math.max(score, userData?.highestScore || 0),
+                    currentStreak: newStreak,
+                    longestStreak: newLongest,
+                    lastActiveDate: new Date()
                 });
 
                 await addDoc(collection(db, 'attempts'), {

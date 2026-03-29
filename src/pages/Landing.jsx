@@ -5,7 +5,7 @@ export default function Landing() {
     return (
         <div className="flex flex-col items-center justify-center min-h-screen p-4 text-center">
             <ShieldAlert className="w-24 h-24 text-blue-500 mb-6" />
-            <h1 className="text-5xl font-bold mb-4 neon-text">CyberQuest</h1>
+            <h1 className="text-5xl font-bold mb-4 neon-text">QuizGuard</h1>
             <p className="text-xl text-gray-400 mb-8 max-w-md">
                 Test Your Cyber Defense Skills. Learn how to protect yourself against modern cyber threats.
             </p>

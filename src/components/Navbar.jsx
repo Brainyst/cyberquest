@@ -24,7 +24,7 @@ export default function Navbar() {
                     <div className="flex items-center">
                         <Link to="/dashboard" className="flex items-center gap-2">
                             <ShieldAlert className="w-8 h-8 text-blue-500" />
-                            <span className="font-bold text-xl neon-text hidden sm:block">CyberQuest</span>
+                            <span className="font-bold text-xl neon-text hidden sm:block">QuizGuard</span>
                         </Link>
 
                         <div className="hidden md:block ml-10">
@@ -48,10 +48,10 @@ export default function Navbar() {
                     </div>
 
                     <div className="flex items-center gap-4">
-                        <div className="flex items-center gap-2 text-gray-300 text-sm">
-                            <User className="w-4 h-4 text-blue-400" />
-                            <span className="hidden sm:block">{userData?.displayName || currentUser.email}</span>
-                        </div>
+                        <Link to="/profile" className="flex items-center gap-2 text-gray-300 hover:text-white transition-colors text-sm border border-transparent hover:border-blue-500/30 p-1.5 rounded-full pr-3 bg-gray-800/30">
+                            <User className="w-4 h-4 text-blue-400 ml-1" />
+                            <span className="hidden sm:block">{userData?.displayName || currentUser.email.split('@')[0]}</span>
+                        </Link>
                         <button
                             onClick={handleLogout}
                             className="text-gray-400 hover:text-red-400 transition-colors p-2 rounded-md focus:outline-none"
