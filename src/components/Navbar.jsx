@@ -1,6 +1,6 @@
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
-import { ShieldAlert, LogOut, User, LayoutDashboard, PlayCircle, Newspaper, Settings } from 'lucide-react';
+import { ShieldAlert, LogOut, User, LayoutDashboard, PlayCircle, Newspaper, Settings, Trophy } from 'lucide-react';
 
 export default function Navbar() {
     const { currentUser, logout, userData } = useAuth();
@@ -37,6 +37,9 @@ export default function Navbar() {
                                 </Link>
                                 <Link to="/insights" className="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium flex gap-2 items-center">
                                     <Newspaper className="w-4 h-4" /> Cyber Insights
+                                </Link>
+                                <Link to="/leaderboard" className="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium flex gap-2 items-center">
+                                    <Trophy className="w-4 h-4" /> Leaderboard
                                 </Link>
                                 {userData?.role === 'admin' && (
                                     <Link to="/admin" className="text-purple-400 hover:text-purple-300 px-3 py-2 rounded-md text-sm font-medium flex gap-2 items-center border border-purple-500/30 bg-purple-500/10">
