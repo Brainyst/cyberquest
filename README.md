@@ -4,15 +4,6 @@ Welcome to **CyberQuest**, a comprehensive Cybersecurity Training and Quiz Web A
 
 ---
 
-## 📸 Screenshots
-*(Add screenshots below)*
-- `![Dashboard](link-to-dashboard-screenshot.png)`
-- `![Quiz Interface](link-to-quiz-screenshot.png)`
-- `![Cyber Insights](link-to-insights-screenshot.png)`
-- `![Admin Panel](link-to-admin-panel-screenshot.png)`
-
----
-
 ## 🌟 Implemented Features
 
 - **User Authentication:** 
