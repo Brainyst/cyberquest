@@ -1,6 +1,6 @@
-# CyberQuest
+# CyberQuest / QuizGuard
 
-Welcome to **CyberQuest**, a comprehensive Cybersecurity Training and Quiz Web Application designed to test, train, and track users' knowledge across various domains of information security. Our goal is to provide an interactive and engaging platform where both beginners and security experts can access curated intelligence, test their skills against diverse threat categories, and track their performance via a detailed reporting dashboard.
+Welcome to **QuizGuard**, a comprehensive Cybersecurity Training and Quiz Web Application designed to test, train, and track users' knowledge across various domains of information security. Our goal is to provide an interactive and engaging platform where both beginners and security experts can access curated intelligence, test their skills against diverse threat categories, and track their performance via a detailed reporting dashboard.
 
 ---
 
@@ -42,7 +42,7 @@ Welcome to **CyberQuest**, a comprehensive Cybersecurity Training and Quiz Web A
 
 ## 🚀 Setup & Installation
 
-Follow these steps to run CyberQuest locally:
+Follow these steps to run QuizGuard locally:
 
 ### 1. Get the Project
 - Download or copy the project files to your local system
@@ -70,7 +70,7 @@ To get Firebase fully functional, create a new Firebase project and fulfill the 
 2. **Initialize Firestore Database:**
    - Go to **Firestore Database** and click **Create database**.
    - Ensure you deploy the appropriate Security Rules (or start in Test Mode for development).
-   - CyberQuest utilizes the following collections: `categories`, `questions`, `articles`, `attempts`, and `users`.
+   - QuizGuard utilizes the following collections: `categories`, `questions`, `articles`, `attempts`, and `users`.
 
 3. **Set Up Environment Variables:**
    - In the root partition of your project (same level as `package.json`), create a file named `.env.local` or `.env`.
